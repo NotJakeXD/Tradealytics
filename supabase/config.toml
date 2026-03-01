@@ -1,0 +1,4 @@
+project_id = "zmwypbxnincrqseevkqm"
+
+[functions.extract-trades]
+verify_jwt = true

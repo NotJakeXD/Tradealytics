@@ -1,0 +1,4 @@
+-- Make the journal-attachments bucket public so files can be accessed
+UPDATE storage.buckets 
+SET public = true 
+WHERE name = 'journal-attachments';
